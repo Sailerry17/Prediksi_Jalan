@@ -1,0 +1,19 @@
+section[data-testid="stSidebar"]{
+    background:#1E3A5F;
+}
+
+h1{
+    color:#003366;
+}
+
+.stMetric{
+
+    border-radius:15px;
+
+    background:white;
+
+    padding:15px;
+
+    box-shadow:2px 2px 10px lightgray;
+
+}
